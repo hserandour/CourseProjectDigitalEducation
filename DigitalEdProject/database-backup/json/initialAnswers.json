@@ -1,0 +1,682 @@
+[
+  {
+    "_creationTime": 1795526920695.0537,
+    "_id": "j9702g7ctpkc4bssdzy9gzk3ss8jvrgq",
+    "answers": [
+      {
+        "answer": "26",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Male",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "Mountain, computer, cow, cloth, head, area, disturbrance, generation, cascade, comprehension",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Multiple times a week",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "A little",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "A little",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1795526920695,
+    "participantId": "jd79rrc6q00py63prmzgzdbaen8jtfs0",
+    "pseudonym": "Vincent",
+    "updatedAt": 1795526920695
+  },
+  {
+    "_creationTime": 1794586139065.1409,
+    "_id": "j970fs6gm51m7haegc7eppr47x8j4rmm",
+    "answers": [
+      {
+        "answer": "66",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Female",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "Horse, garage, camper, lamp, lawnmower,  couch, house, jackhammer, bunny, farm\n",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Less often than once per month",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "A little",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1794586139065,
+    "participantId": "jd73wq68s65h0gwb4yt5n5s6s18j58m9",
+    "pseudonym": "Ralf",
+    "updatedAt": 1794586139065
+  },
+  {
+    "_creationTime": 1794230276273.1226,
+    "_id": "j970y8ajxg98g32pxsddets98x8hxcsq",
+    "answers": [
+      {
+        "answer": "21",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Female",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "Nose, Architecture, Drink, Hairtie, University, Chocolate, Polaroid, Computer, Marker",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Multiple times a week",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1794230276273,
+    "participantId": "jd78cx5ya85qz4da7xfy5dkj7s8hw1c8",
+    "pseudonym": "Jule",
+    "updatedAt": 1794230276273
+  },
+  {
+    "_creationTime": 1795081475606.4944,
+    "_id": "j971cn4egf01m6emtk1zh1fskx8jghwy",
+    "answers": [
+      {
+        "answer": "20",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Male",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "Sausage, lake, work, plane, sock, cartoon, medal, key, sheet, thought",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Once per month",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1795081475606,
+    "participantId": "jd7aywb9q05zf9wjhbvyzapahs8jgj4b",
+    "pseudonym": "Eliott",
+    "updatedAt": 1795081475606
+  },
+  {
+    "_creationTime": 1794767794497.581,
+    "_id": "j972jjnfd3h63zw57s8gtd6gdx8j9db4",
+    "answers": [
+      {
+        "answer": "73",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Male",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "Tree, riverside, horse, you, Mariann Petersen, email, plate, Germany, jail, story",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Less often than once per month",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1794767794497,
+    "participantId": "jd79t9jc0pqb2b31v6zmmnt9j18j8t75",
+    "pseudonym": "Sonny P",
+    "updatedAt": 1794767794497
+  },
+  {
+    "_creationTime": 1795794943147.286,
+    "_id": "j974cpxnahtc42sfy5ddz6mj298k1rxp",
+    "answers": [
+      {
+        "answer": "29",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Female",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "India, bottle, almonds, medicine, henna, airplane, cumin, tapestry, pen, curtain ",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Once per month",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1795794943147,
+    "participantId": "jd726gr478z3w65ea06xgmggjh8k0wxy",
+    "pseudonym": "Neelu",
+    "updatedAt": 1795794943147
+  },
+  {
+    "_creationTime": 1793688457267.126,
+    "_id": "j974de8xwf5k6pjgm8pq38t6098hg6y7",
+    "answers": [
+      {
+        "answer": "22",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Female",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "fish, time, yellow, car, bin, pinecone, fire, paris, laser, magic",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Daily",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1793688457267,
+    "participantId": "jd7adcqaj00xaxw6agqm1gg5kn8hg5pn",
+    "pseudonym": "Anna",
+    "updatedAt": 1793688457267
+  },
+  {
+    "_creationTime": 1795200162170.571,
+    "_id": "j9751ptmkwjab0bwn086x1w5vs8jjkkz",
+    "answers": [
+      {
+        "answer": "22",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Female",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "water, bitch, trumpet, extinguisher, keyboard, cat, love, goo, swamp, table, Mauritius, ",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Once a week",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1795200162170,
+    "participantId": "jd7a4m8p32h1xmgqg9veqp84m98jk1vy",
+    "pseudonym": "ada",
+    "updatedAt": 1795200162170
+  },
+  {
+    "_creationTime": 1795589296900.3687,
+    "_id": "j976eammvkhxhx01tkngtz136s8jxcey",
+    "answers": [
+      {
+        "answer": "21",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Male",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "Numa, Guillaume, Zélie, Vincent, Garance, Magali, Paul, Hervé, Olivier, Océane",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Daily",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1795589296900,
+    "participantId": "jd7d8rp94dmkg7fpbd6jmjzped8jxf6a",
+    "pseudonym": "Numa",
+    "updatedAt": 1795589296900
+  },
+  {
+    "_creationTime": 1795514985052.9834,
+    "_id": "j976zp589pcbbnhwg0qaxr35hx8jtaa8",
+    "answers": [
+      {
+        "answer": "22",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Female",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "banana, chairs, angel, coat, biology, hand, phone, teacher, pokemon, squids,",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Once a week",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1795514985052,
+    "participantId": "jd7crq71cy5evfctwkm61br27h8jvdjj",
+    "pseudonym": "AngeB21",
+    "updatedAt": 1795514985052
+  },
+  {
+    "_creationTime": 1795382945715.0852,
+    "_id": "j977ghs91nnwwg0x3hckjmp6tn8jq0g8",
+    "answers": [
+      {
+        "answer": "22",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Male",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "Fish, Furnace, Game, Zeolite, End, Poultice, Nation, Hill, Rug, Restraint ",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Daily",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "A little",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "A little",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1795382945715,
+    "participantId": "jd77cy7k7mmk145gp7qxbmzajx8jqqc3",
+    "pseudonym": "Jimmy Space",
+    "updatedAt": 1795382945715
+  },
+  {
+    "_creationTime": 1794949772472.699,
+    "_id": "j977t4ftnaepsk02s2y09sbcpd8jdv0z",
+    "answers": [
+      {
+        "answer": "34",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Female",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "1.Concentration 2.Rain 3.Empathy 4.Fire 5.Determination 6. Anxiety 7.Door 8.Baby 9.Happiness 10.Work",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Multiple times a week",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "A lot",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "A little",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1794949772472,
+    "participantId": "jd74cma1weac1b3beg906a9ma18jdd78",
+    "pseudonym": "Blenda",
+    "updatedAt": 1794949772472
+  },
+  {
+    "_creationTime": 1794235598165.622,
+    "_id": "j978ww2vgdhzx1cem6k622jm298hxdwh",
+    "answers": [
+      {
+        "answer": "22",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Female",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "Liver, team, bandana, love, norway, tango, sieve, dream, plant, diver",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Daily",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1794235598165,
+    "participantId": "jd75vbfs8trxq9dxzg76mk68358hwa6m",
+    "pseudonym": "Marike",
+    "updatedAt": 1794235598165
+  },
+  {
+    "_creationTime": 1794518447493.1724,
+    "_id": "j979qsppz1b8f8x97jmen1b8ax8j3q01",
+    "answers": [
+      {
+        "answer": "26",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Male",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "Métro, banc, ciel, microscope, hérisson, lac, ville, montagne, argent, langue",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Once per month",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Somewhat",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1794518447493,
+    "participantId": "jd78v6jjtzc1edx7ms7zttahwx8j20zk",
+    "pseudonym": "Jean-Joseph de Châteauneuf-Randon",
+    "updatedAt": 1794518447493
+  },
+  {
+    "_creationTime": 1795801009178.4907,
+    "_id": "j979zd1r58fw2ctbtcy61k4jwx8k0a67",
+    "answers": [
+      {
+        "answer": "25",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Male",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "poulet, circonstances, stratification, angle, thug, train, nationalité, PIB, bonnet, douille",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Multiple times a week",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1795801009178,
+    "participantId": "jd7dkpk43r0qnzmkx91406zfj98k1ax2",
+    "pseudonym": "Lyyynx",
+    "updatedAt": 1795801009178
+  },
+  {
+    "_creationTime": 1794565793673.4937,
+    "_id": "j97bptxf0fc8zc6zahczaw5kws8j5k2v",
+    "answers": [
+      {
+        "answer": "34",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Male",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "Rocket, grass, dish, chair, horse , ship, tree, baloon, shoe, glass.",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Once a week",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "A lot",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Quite a bit",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1794565793673,
+    "participantId": "jd749t31d2r1angajnqvngr1m58j54ap",
+    "pseudonym": "Nick",
+    "updatedAt": 1794565793673
+  },
+  {
+    "_creationTime": 1793713693921.906,
+    "_id": "j97catb2skeqp022pm4e0rdm398hg2vn",
+    "answers": [
+      {
+        "answer": "19",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Male",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "Bird, water, moon, bandit, mongolia, ivy, language, puzzle, type, rubber ",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Daily",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1793713693921,
+    "participantId": "jd769qq78w68g5xcgntd1yxgqh8hgg96",
+    "pseudonym": "Mark",
+    "updatedAt": 1793713693921
+  },
+  {
+    "_creationTime": 1795013872445.8567,
+    "_id": "j97dqjxmmbm5f6rhmhp5vtp78n8jf8q5",
+    "answers": [
+      {
+        "answer": "40",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Female",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "Democracy, blanket, face, freedom, fast, space, easy, table, test, animal",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Multiple times a week",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "A little",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "A little",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1795013872445,
+    "participantId": "jd7dk39bzjrnd50txb56dgr4058jez8j",
+    "pseudonym": "Albina Lala",
+    "updatedAt": 1795013872445
+  },
+  {
+    "_creationTime": 1794903351835.5928,
+    "_id": "j97ejnyme6wj2a46zbs5aejwj18jdjt3",
+    "answers": [
+      {
+        "answer": "20",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Male",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "castle, school, name, game, idea, information, horse, sun,computer, children",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Multiple times a week",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1794903351835,
+    "participantId": "jd79jj6c1fe1ys7cwjxtjadfen8jdw5z",
+    "pseudonym": "Romain",
+    "updatedAt": 1794903351835
+  },
+  {
+    "_creationTime": 1795810076950.6218,
+    "_id": "j97es8qxa6g0r7rg7tdbnvxat58k0547",
+    "answers": [
+      {
+        "answer": "27",
+        "questionId": "Age"
+      },
+      {
+        "answer": "Male",
+        "questionId": "Gender"
+      },
+      {
+        "answer": "Car, apple, mountain, China, atoms, Monday, glass, university, depuis, whale ",
+        "questionId": "Divergent-creativity"
+      },
+      {
+        "answer": "Multiple times a week",
+        "questionId": "Chatbot-usage-frequency"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-skanderbeg"
+      },
+      {
+        "answer": "Nothing at all",
+        "questionId": "Prior-knowledge-balkans"
+      }
+    ],
+    "createdAt": 1795810076950,
+    "participantId": "jd754r4hm45jhnyvqn19re90jx8k1dj6",
+    "pseudonym": "anouk",
+    "updatedAt": 1795810076950
+  }
+]
